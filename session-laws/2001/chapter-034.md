@@ -1,0 +1,35 @@
+# Chapter 34 SLA 01 (HB 189): REPEAL TERM LIMITS/TERM LIMITS PLEDGES
+
+HB0189a -1- HB 189 
+ New Text Underlined [DELETED TEXT BRACKETED]  
+ 
+22-LS0749\A 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ HOUSE BILL NO. 189 
+ 
+IN THE LEGISLATURE OF THE STATE OF ALASKA 
+ 
+TWENTY-SECOND LEGISLATURE - FIRST SESSION 
+ 
+BY THE HOUSE JUDICIARY COMMITTEE 
+ 
+Introduced:  3/16/01 
+Referred:  State Affairs, Judiciary  
+ 
+ 
+A BILL 
+ 
+FOR AN ACT ENTITLED 
+ 
+"An Act repealing statutory provisions relating to term limits and term limit pledges." 1 
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF ALASKA: 2 
+   * Section 1.  AS 15.15.500, 15.15.505, 15.15.510, 15.15.515, 15.15.520, 15.15.525, 3 
+15.15.530, 15.15.535, 15.15.550, 15.15.555, 15.15.560, 15.15.565, 15.15.570, and 15.15.575 4 
+are repealed.  5
