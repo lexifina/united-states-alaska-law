@@ -1,0 +1,21 @@
+# Chapter 80 SLA 00 (SB 204): EXTEND ALASKA COMMISSION ON AGING
+
+SB0204c -1- HCS SB 204(FIN)
+New Text Underlined [DELETED TEXT BRACKETED]
+1-LS1288\H
+HOUSE CS FOR SENATE BILL NO. 204(FIN)
+IN THE LEGISLATURE OF THE STATE OF ALASKA
+TWENTY-FIRST LEGISLATURE - SECOND SESSION
+BY THE HOUSE FINANCE COMMITTEE
+Offered: 4/19/00
+Referred: Rules
+Sponsor(s): SENATE HEALTH, EDUCATION AND SOCIAL SERVICES COMMITTEE
+A BILL
+FOR AN ACT ENTITLED
+"An Act extending the termination date of the Alaska Commission on Aging; and1
+providing for an effective date."2
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF ALASKA:3
+* Section 1. AS 44.66.010(a)(10) is amended to read:4
+(10) Alaska Commission on Aging (AS 44.21.200) -- June 30, 20045
+[2000];6
+* Sec. 2. This Act takes effect June 30, 2000.7
