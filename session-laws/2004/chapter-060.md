@@ -1,0 +1,168 @@
+# Chapter 60 SLA 04 (HB 351): CARBON MONOXIDE DETECTION DEVICES
+
+Enrolled HB 351 
+LAWS OF ALASKA 
+ 
+2004 
+ 
+ 
+ 
+Source Chapter No. 
+CSHB 351(JUD) _______ 
+ 
+ 
+ 
+ 
+AN ACT 
+ 
+Relating to the devices, including carbon monoxide detection devices, required in dwellings; 
+and providing for an effective date. 
+ 
+ 
+_______________ 
+ 
+ 
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF ALASKA: 
+ 
+ 
+ 
+THE ACT FOLLOWS ON PAGE 1
+
+
+
+
+ 
+ -1- Enrolled HB 351 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+AN ACT 
+ 
+ 
+Relating to the devices, including carbon monoxide detection devices, required in dwellings; 1 
+and providing for an effective date. 2 
+_______________ 3 
+   * Section 1.  AS 18.70.095(a) is amended to read: 4 
+(a)  Smoke detection devices shall be installed and maintained in all dwelling 5 
+units in the state , and carbon monoxide detection devices shall be installed and 6 
+maintained in all qualifying dwelling units in the state .  The smoke detection  7 
+devices must [SHALL] be of a type and shall be installed in a manner approved by 8 
+the state fire marshal.  The carbon monoxide detection devices must have an alarm 9 
+and shall be installed and maintained according to manufacturers’ 10 
+recommendations. 11 
+   * Sec. 2.  AS 18.70.095(b) is amended to read: 12 
+(b)  In a dwelling unit occupied under the terms of a rental agreement or under 13 
+a month-to-month tenancy,  14 
+
+ 
+Enrolled HB 351 -2-  
+(1)  at the time of each occupancy , the landlord shall provide smoke 1 
+detection devices and, if the dwelling unit is a qualifying dwelling unit, carbon 2 
+monoxide detection devices; the devices must be  in working condition , and, after 3 
+notification of any deficiencies  by the tenant, the landlord  shall be responsible for 4 
+repair or replacement; and  5 
+(2)  the tenant shall keep the devices in working condition by keeping 6 
+charged batteries in battery-operated devices, if possible, by testing the devices 7 
+periodically, if possible, and by refraining from permanently disabling the devices. 8 
+   * Sec. 3.  AS 18.70.095(c) is amended to read: 9 
+(c)  If a landlord did not know and had not been notified of the need to repair 10 
+or replace a smoke detection device or a carbon monoxide detection device , the 11 
+landlord’s failure to repair or replace the device may not be considered as evidence of 12 
+negligence in a subsequent civil action arising from death, property loss, or personal 13 
+injury. 14 
+   * Sec. 4.  AS 18.70.095(d) is repealed and reenacted to read: 15 
+(d)  In this section, 16 
+(1)  "dwelling unit" has the meaning given in AS 34.03.360; 17 
+(2)  "landlord" has the meaning given in AS 34.03.360; 18 
+(3)  "qualifying dwelling unit" means a dwelling unit that 19 
+(A)  contains or is serviced by a carbon-based-fueled appliance 20 
+or device that produces by-products of combustion;  21 
+(B)  has an attached garage or carport; or 22 
+(C)  is adjacent to a parking space; 23 
+(4)  "rental agreement" has the meaning given in AS 34.03.360; 24 
+(5)  "tenant" has the meaning given in AS 34.03.360. 25 
+   * Sec. 5.  AS 18.70.100(a) is amended to read: 26 
+(a)  Except as provided in (c) of this section, a  [A] person who violates a 27 
+provision of AS 18.70.010 - 18.70.100 or a regulation adopted under those sections, or 28 
+who fails to comply with an order issued under AS 18.70.010 - 18.70.100, is guilty of 29 
+a class B misdemeanor.  When not otherwise specified, each 10 days that the violation 30 
+or noncompliance continues is a separate offense. 31 
+
+ 
+ -3- Enrolled HB 351 
+   * Sec. 6.  AS 18.70.100 is amended by adding a new subsection to read: 1 
+(c)  A person who violates AS 18.70.095, as that section relates to carbon 2 
+monoxide detection devices, is guilty of a violation.  In this subsection, "violation" has 3 
+the meaning given in AS 11.81.900. 4 
+   * Sec. 7.  AS 34.03.100(a) is amended to read: 5 
+(a)  The landlord shall  6 
+(1)  make all repairs and do whatever is necessary to put and keep the 7 
+premises in a fit and habitable condition;  8 
+(2)  keep all common areas of the premises in a clean and safe 9 
+condition;  10 
+(3)  maintain in good and safe working order and condition all 11 
+electrical, plumbing, sanitary, heating, ventilating, air-conditioning, kitchen, and other 12 
+facilities and appliances, including elevators, supplied or required to be supplied by 13 
+the landlord;  14 
+(4)  provide and maintain appropriate receptacles and conveniences for 15 
+the removal of ashes, garbage, rubbish, and other waste incidental to the occupancy of 16 
+the dwelling unit and arrange for their removal;  17 
+(5)  supply running water and reasonable amounts of hot water and heat 18 
+at all times, insofar as energy conditions permit, except where the building that 19 
+includes the dwelling unit is so constructed that heat or hot water is generated by an 20 
+installation within the exclusive control of the tenant and supplied by a direct public 21 
+utility connection;  22 
+(6)  if requested by the tenant, provide and maintain locks and furnish 23 
+keys reasonably adequate to ensure safety to the tenant’s person and property; and  24 
+(7)  provide smoke detection devices and carbon monoxide detection 25 
+devices as required under AS 18.70.095.  26 
+   * Sec. 8.  AS 34.03.120(a) is amended to read: 27 
+(a)  The tenant  28 
+(1)  shall keep that part of the premises occupied and used by the tenant 29 
+as clean and safe as the condition of the premises permit;  30 
+(2)  shall dispose all ashes, rubbish, garbage, and other waste from the 31 
+
+ 
+Enrolled HB 351 -4-  
+dwelling unit in a clean and safe manner;  1 
+(3)  shall keep all plumbing fixtures in the dwelling unit or used by the 2 
+tenant as clean as their condition permits;  3 
+(4)  shall use in a reasonable manner all electrical, plumbing, sanitary, 4 
+heating, ventilating, air-conditioning, kitchen, and other facilities and appliances 5 
+including elevators in the premises;  6 
+(5)  may not deliberately or negligently destroy, deface, damage, 7 
+impair, or remove a part of the premises or knowingly permit any person to do so;  8 
+(6)  may not unreasonably disturb, or permit others on the premises 9 
+with the tenant’s consent to unreasonably disturb, a neighbor’s peaceful enjoyment of 10 
+the premises;  11 
+(7)  shall maintain smoke detection devices and carbon monoxide 12 
+detection devices as required under AS 18.70.095; 13 
+(8)  may not, except in an emergency when the landlord cannot be 14 
+contacted after reasonable effort to do so, change the locks on doors of the premises 15 
+without first securing the written agreement of the landlord and, immediately after 16 
+changing the locks, providing the landlord a set of keys to all doors for which locks 17 
+have been changed; in an emergency, the tenant may change the locks and shall, 18 
+within five days, provide the landlord a set of keys to all doors for which locks have 19 
+been changed and written notice of the change; and 20 
+(9)  may not unreasonably engage in conduct, or permit others on the 21 
+premises to engage in conduct, that results in the imposition of a fee under a municipal 22 
+ordinance adopted under AS 29.35.125. 23 
+   * Sec. 9.  This Act takes effect January 1, 2005. 24
