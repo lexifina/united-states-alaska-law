@@ -1,0 +1,19 @@
+# Chapter 69 SLA 97 (SB 106): NOTARY PUBLIC BOND
+
+SB0106A -1- SB 106
+New Text Underlined [DELETED TEXT BRACKETED]
+0-LS0535\A
+SENATE BILL NO. 106
+IN THE LEGISLATURE OF THE STATE OF ALASKA
+TWENTIETH LEGISLATURE - FIRST SESSION
+BY THE SENATE JUDICIARY COMMITTEE BY REQUEST
+Introduced: 2/26/97
+Referred: Judiciary
+A BILL
+FOR AN ACT ENTITLED
+"An Act relating to the bond required of a notary public."1
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF ALASKA:2
+* Section 1. AS 44.50.120 is amended to read:3
+Sec. 44.50.120. Bond. Every person appointed a notary public after July 1,4
+1961, shall execute an official bond of $1,000 [, APPROVED BY THE CLERK OF5
+THE SUPERIOR COURT].6
