@@ -1,0 +1,20 @@
+# Chapter 49 SLA 95 (HB 239): DRAGONFLY AS STATE INSECT
+
+HB0239bHB0239b -1- -1- CSHB CSHB 239(STA)239(STA)
+New Text Underlined [DELETED TEXT BRACKETED]
+(LIMITED RUN FOR ADDITIONAL CO-SPONSORS) 9-LS0861\C
+CS FOR HOUSE BILL NO. 239(STA)
+IN THE LEGISLATURE OF THE STATE OF ALASKA
+NINETEENTH LEGISLATURE - FIRST SESSION
+BY THE HOUSE STATE AFFAIRS COMMITTEE
+Offered: 3/24/95
+Referred: Rules
+Sponsor(s): REPRESENTATIVES NICHOLIA, Robinson
+SENATOR Lincoln
+A BILL
+FOR AN ACT ENTITLED
+"An Act declaring the four spot skimmer dragonfly as the official state insect."1
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF ALASKA:2
+* Section 1. AS 44.09 is amended by adding a new section to read:3
+Sec. 44.09.130. STATE INSECT. The four spot skimmer dragonfly is the4
+official state insect.5
