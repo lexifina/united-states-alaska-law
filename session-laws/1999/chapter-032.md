@@ -1,0 +1,17 @@
+# Chapter 32 SLA 99 (HB 94): ABC BD EMPLOYEES NOT EXEMPT EMPLOYEES
+
+HB0094a -1- HB 94
+New Text Underlined [DELETED TEXT BRACKETED]
+1-LS0459\A
+HOUSE BILL NO. 94
+IN THE LEGISLATURE OF THE STATE OF ALASKA
+TWENTY-FIRST LEGISLATURE - FIRST SESSION
+BY REPRESENTATIVE KOTT
+Introduced: 2/16/99
+Referred: Labor and Commerce, Finance
+A BILL
+FOR AN ACT ENTITLED
+"An Act removing employees of the Alcoholic Beverage Control Board from the1
+exempt service."2
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF ALASKA:3
+* Section 1. AS 39.25.110(15) is repealed.4
