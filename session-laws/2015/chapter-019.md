@@ -1,0 +1,89 @@
+# Chapter 19 SLA 15 (HB 4): AUTOMATED EXTERNAL DEFIBRILLATOR
+
+Enrolled HB 4 
+LAWS OF ALASKA 
+ 
+2015 
+ 
+ 
+ 
+Source Chapter No. 
+HB 4 _______ 
+ 
+ 
+ 
+ 
+AN ACT 
+ 
+Relating to automated external defibrillators. 
+ 
+ 
+_______________ 
+ 
+ 
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF ALASKA: 
+ 
+ 
+ 
+THE ACT FOLLOWS ON PAGE 1
+
+
+
+
+ 
+ -1- Enrolled HB 4 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+AN ACT 
+ 
+ 
+Relating to automated external defibrillators. 1 
+_______________ 2 
+   * Section 1. AS 09.65.087(b) is amended to read: 3 
+(b)  A person who acquires or provides an automated external defibrillator 4 
+device for use on a victim of a perceived medical emergency is not liable for civil 5 
+damages resulting from the use or attempted use of the device. This subsection does 6 
+not apply to civil da mages resulting from gross negligence [THE FAILURE OF THE 7 
+PERSON WHO ACQUIRES OR PROVIDES THE DEVICE TO  8 
+(1)  NOTIFY THE LOCAL EMERGENCY MEDICAL RESPONSE 9 
+AUTHORITY OR OTHER APPROPRIATE ENTITY OF THE MOST RECENT 10 
+PLACEMENT OF THE DEVICE WITHIN 30 DAYS FOLLOWING PLACEMENT 11 
+OF THE DEVICE;  12 
+(2)  PROPERLY MAINTAIN AND TEST THE DEVICE;  13 
+(3)  PROVIDE, WITHIN A RE ASONABLE PROXIMITY TO THE 14 
+DEVICE'S USUAL LOCATION, A MEANS OF NOTIFYING THE LOCAL 15 
+
+ 
+Enrolled HB 4 -2-  
+EMERGENCY MEDICAL RESPONSE AUTHORITY THAT AN EMERGENCY 1 
+EXISTS IN THE EVENT THAT A ME DICAL EMERGENCY OCCURS WHERE 2 
+THE DEVICE IS USED; OR  3 
+(4)  PROVIDE APPROPRIATE TRAINING IN THE USE OF THE 4 
+DEVICE TO AN EMPLOYEE OR AGENT OF THE PERSON WHO ACQUIRES 5 
+OR PROVIDES THE DEVICE; HOWEVE R, THIS PARAGRAPH DOES NOT 6 
+APPLY AND IMMUNITY IS PROVIDED  UNDER THIS SUBSECTION IF THE 7 
+PERIOD OF TIME ELAPSING BETW EEN HIRING THE PERSON AS AN 8 
+EMPLOYEE OR AGENT AND THE OC CURRENCE OF THE HARM, OR 9 
+BETWEEN THE ACQUISITION OF TH E DEVICE AND THE OCCURRENCE OF 10 
+THE HARM IN ANY CASE IN WHICH THE DEVICE WAS ACQUIRED AFTER 11 
+HIRING THE EMPLOYEE OR AGENT, WAS NOT IN EXCESS OF SIX 12 
+MONTHS].  13 
+   * Sec. 2. AS 09.65.087(d) is repealed. 14
