@@ -1,0 +1,231 @@
+# Chapter 82 SLA 18 (SB 216): SCHOOL FUNDING FOR CONSOLIDATED SCHOOLS
+
+Enrolled SB 216 
+LAWS OF ALASKA 
+ 
+2018 
+ 
+ 
+ 
+Source Chapter No. 
+CSSB 216(FIN) _______ 
+ 
+ 
+ 
+ 
+AN ACT 
+ 
+Relating to the calculation of s tate aid for schools that conso lidate; relating to the 
+determination of the number of schools in a district; and providing for an effective date. 
+ 
+ 
+_______________ 
+ 
+ 
+BE IT ENACTED BY THE LEGISLATURE OF THE STATE OF ALASKA: 
+ 
+ 
+ 
+THE ACT FOLLOWS ON PAGE 1
+
+
+
+
+ 
+ -1- Enrolled SB 216 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+AN ACT 
+ 
+ 
+Relating to the calculation of s tate aid for schools that conso lidate; relating to the 1 
+determination of the number of schools in a district; and providing for an effective date. 2 
+_______________ 3 
+   * Section 1. AS 14.17.410(b) is amended to read: 4 
+(b)  Public school funding consists of state aid, a required lo cal contribution, 5 
+and eligible federal impact aid determined as follows:  6 
+(1)  state aid equals basic need minus a required local contrib ution and 7 
+90 percent of eligible federal impact aid for that fiscal year;  basic need equals the sum 8 
+obtained under (D) of this paragraph, multiplied by the base st udent allocation set out 9 
+in AS 14.17.470; district adjusted ADM is calculated as follows:  10 
+(A)  the ADM of each school in the district is calculated by 11 
+applying the school size factor to the student count as set out in AS 14.17.450;  12 
+(B)  the number obtained under (A) of this paragraph is 13 
+
+ 
+Enrolled SB 216 -2-  
+multiplied by the district cost factor described in AS 14.17.460;  1 
+(C)  the ADMs of each school i n a district, as adjusted 2 
+according to (A) and (B) of this paragraph, are added; the sum is then 3 
+multiplied by the special needs factor set out in AS 14.17.420( a)(1) and the 4 
+secondary school vocational and technical instruction funding f actor set out in 5 
+AS 14.17.420(a)(3);  6 
+(D)  the number obtained for intensive services under 7 
+AS 14.17.420(a)(2) and the number obt ained for correspondence s tudy under 8 
+AS 14.17.430 are added to the numbe r obtained under (C) of this  paragraph or 9 
+under (H) and (I) of this paragraph;  10 
+(E)  notwithstanding (A) - (C) of this paragraph, if a school 11 
+district's ADM adjusted for sc hool size under (A) of this parag raph decreases 12 
+by five percent or more from one fiscal year to the next fiscal  year, the school 13 
+district may use the last fiscal year before the decrease as a base fiscal year to 14 
+offset the decrease, according to the following method:  15 
+( i )   f o r  t h e  f i r s t  f i s c a l  y e a r  a f t e r  t h e  b a s e  f i s c a l  y e a r  16 
+determined under this subparagraph, the school district's ADM adjusted 17 
+for school size determined under (A) of this paragraph is calcu lated as 18 
+the district's ADM adjusted for school size, plus 75 percent of  the 19 
+difference in the district's ADM  adjusted for school size betwe en the 20 
+base fiscal year and the first fiscal year after the base fiscal year;  21 
+(ii)  for the second fiscal year after the base fiscal year 22 
+determined under this subparagraph, the school district's ADM adjusted 23 
+for school size determined under (A) of this paragraph is calcu lated as 24 
+the district's ADM adjusted for school size, plus 50 percent of  the 25 
+difference in the district's ADM  adjusted for school size betwe en the 26 
+base fiscal year and the second fiscal year after the base fiscal year;  27 
+(iii)  for the third fiscal year after the base fiscal year 28 
+determined under this subparagraph, the school district's ADM adjusted 29 
+for school size determined under (A) of this paragraph is calcu lated as 30 
+the district's ADM adjusted for school size, plus 25 percent of  the 31 
+
+ 
+ -3- Enrolled SB 216 
+difference in the district's ADM  adjusted for school size betwe en the 1 
+base fiscal year and the third fiscal year after the base fiscal year;  2 
+(F)  the method established in (E) of this paragraph is availab le 3 
+to a school district for the three fiscal years following the b ase fiscal year 4 
+determined under (E) of this para graph only if the district's A DM adjusted for 5 
+school size determined under (A) of this paragraph for each fis cal year is less 6 
+than the district's ADM adjusted for school size in the base fiscal year;  7 
+(G)  the method established in ( E) of this paragraph does not 8 
+apply to a decrease in the district's ADM adjusted for school s ize resulting 9 
+from a loss of enrollment that occurs as a result of a boundary  change under 10 
+AS 29;  11 
+( H)   no t wit hs t a n ding  ( A )  -  ( C )  o f t his  pa r a g r a ph,  i f o ne  o r  12 
+more schools close and consolidate with one or more other schoo ls in the 13 
+same community and district and, as a result of the consolidati on, basic 14 
+need generated by the district's ADM of the consolidated school s as 15 
+adjusted under (A) - (C) of this paragraph decreases, the distr ict may use 16 
+the last fiscal year before the consolidation as the base fisca l year to offset 17 
+that decrease for the first four fiscal years following consoli dation 18 
+according to the following method: 19 
+(i)  for the first two  fis cal years after the base fiscal 20 
+year, the district's ADM of the consolidated schools as adjuste d 21 
+under (A) - (C) of this paragraph is calculated by dividing the  sum 22 
+of the district's ADM of the consolidated schools as adjusted u nder 23 
+(A) - (C) of this paragraph for the base fiscal year by the sum of the 24 
+district's ADM of the consolidated schools for the base fiscal year 25 
+without adjustment, and subtracting the quotient obtained by 26 
+dividing the district's ADM of the consolidated schools for the  27 
+current fiscal year as adjusted under (A) - (C) of this paragra ph by 28 
+the sum of the district's ADM of the consolidated schools for t he 29 
+current fiscal year without adjustment, multiplying that number  30 
+by the sum of the district's ADM of the consolidated schools fo r the 31 
+
+ 
+Enrolled SB 216 -4-  
+current fiscal year without adjustment, and adding that number to 1 
+the sum of the district's ADM of the consolidated schools for t he 2 
+current fiscal year as adjusted under (A) - (C) of this paragraph; 3 
+(ii)  for the third fiscal year  after the base fiscal year, 4 
+the district's ADM of the consolidated schools as adjusted unde r 5 
+(A) - (C) of this paragraph is calculated by dividing the sum o f the 6 
+district's ADM of the consolidated schools as adjusted under (A ) - 7 
+(C) of this paragraph for the base fiscal year by the sum of th e 8 
+district's ADM of the consolidated schools for the base fiscal year 9 
+without adjustment, and subtracting the quotient obtained by 10 
+dividing the sum of the district's ADM of the consolidated scho ols 11 
+for the current fiscal  year as adjusted under (A) - (C) of this  12 
+paragraph by the sum of the district's ADM of the consolidated 13 
+schools for the current fiscal year, multiplying that number by  the 14 
+s u m  o f  t h e  d i s t r i c t ' s  A D M  o f  t h e  c o n s o l i d a t e d  s c h o o l s  f o r  t h e  15 
+current fiscal year without adjustment, multiplying that number  16 
+by 66 percent, and adding that number to the sum of the distric t's 17 
+ADM of the consolidated schools for the current fiscal year as 18 
+adjusted under (A) - (C) of this paragraph; 19 
+(iii)  for the fourth fiscal year after the base fiscal 20 
+year, the district's ADM of the consolidated schools as adjuste d 21 
+under (A) - (C) of this paragraph is calculated by dividing the  sum 22 
+of the district's ADM of the consolidated schools as adjusted u nder 23 
+(A) - (C) of this paragraph for the base fiscal year by the sum of the 24 
+district's ADM of the consolidated schools for the base fiscal year 25 
+without adjustment, and subtracting the quotient obtained by 26 
+dividing the sum of the district's ADM of the consolidated scho ols 27 
+for the current fiscal  year as adjusted under (A) - (C) of this  28 
+paragraph by the sum of the district's ADM of the consolidated 29 
+schools for the current fiscal year, multiplying that number by  the 30 
+s u m  o f  t h e  d i s t r i c t ' s  A D M  o f  t h e  c o n s o l i d a t e d  s c h o o l s  f o r  t h e  31 
+
+ 
+ -5- Enrolled SB 216 
+current fiscal year without adjustment, multiplying that number  1 
+by 33 percent, and adding that number to the sum of the distric t's 2 
+ADM of the consolidated schools for the current fiscal year as 3 
+adjusted under (A) - (C) of this paragraph; 4 
+(iv)  to calculate the district's basic need for each 5 
+fiscal year, the number obtained through the calculation in (i) , (ii), 6 
+or (iii) of this subparagraph is added to the number obtained under 7 
+(C) of this paragraph for the remainder of the district; 8 
+(I)  if the basic need calculated under (H)(i) - (iii) of this 9 
+paragraph for one of the first four fiscal years after consolid ation is less 10 
+than the basic need calculated under (A) - (C) of this paragrap h for that 11 
+fiscal year, the basic need may not be adjusted under (H) of th is 12 
+paragraph for that fiscal year; 13 
+( J )   a  d i s t r i c t  m a y  n o t  o f f s e t  a  d e c r e a s e  u n d e r  ( H )  o f  t h i s  14 
+paragraph if  15 
+(i)  a new facility is constructed in the district for the 16 
+consolidation; or 17 
+(ii)  the district offset a decrease under (E) of this 18 
+paragraph in the same fiscal year; 19 
+(K)  a district that offsets a decrease under (H) of this 20 
+paragraph may not reopen a school  that was closed for consolida tion in 21 
+the district until 22 
+(i)  seven or more years have passed since the school 23 
+closure; and 24 
+(ii)  the district provides evidence satisfactory to the 25 
+department that the schools affected by the consolidation are o ver 26 
+capacity; 27 
+(L)  a district may not reopen and reconsolidate a school 28 
+that was consolidated in the district more than once every seve n years for 29 
+purposes of the calculations made under (H) of this paragraph; 30 
+(M)  a district offsetting a decrease under (H) of this 31 
+
+ 
+Enrolled SB 216 -6-  
+paragraph shall provide the depar tment with the list of schools  1 
+participating in the consolidation and the corresponding ADM; 2 
+(2)  the required local contribution of a city or borough school district is 3 
+the equivalent of a 2.65 mill tax levy on the full and true val ue of the taxable real and 4 
+personal property in the distric t as of January 1 of the second  preceding fiscal year, as 5 
+determined by the Department o f Commerce, Community, and Econom ic 6 
+Development under AS 14.17.510 and AS 29.45.110, not to exceed 45 percent of a 7 
+district's basic need for the preceding fiscal year as determin ed under (1) of this 8 
+subsection. 9 
+   * Sec. 2. AS 14.17.905 is amended by adding a new subsection to read: 10 
+(c)  Notwithstanding (a)(2) and (a)(3) of this section, in a co mmunity with an 11 
+ADM of greater than 425 that has only one facility administered  as a school for 12 
+students in grades kindergarten through 12, the number of schoo ls for the community 13 
+shall be counted under (a)(2) of this section. 14 
+   * Sec. 3. The uncodified law of the State of Alaska is amended by adding a new section to 15 
+read: 16 
+APPLICABILITY. AS 14.17.410(b), as amended by sec. 1 of this Ac t, applies to 17 
+schools that consolidate on or after the effective date of this Act. 18 
+   * Sec. 4. This Act takes effect immediately under AS 01.10.070(c). 19
