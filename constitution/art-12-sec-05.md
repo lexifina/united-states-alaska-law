@@ -1,0 +1,2 @@
+# Article XII, Section 5. Oath of Office
+All public officers, before entering upon the duties of their offices, shall take and subscribe to the following oath or affirmation: "I do solemnly swear (or affirm) that I will support and defend the Constitution of the United States and the Constitution of the State of Alaska, and that I will faithfully discharge my duties as . . . . . . . . . . . . to the best of my ability." The legislature may prescribe further oaths or affirmations.

@@ -1,0 +1,2 @@
+# Article XV, Section 19. First Reapportionment
+The first reapportionment of the house of representatives shall be made immediately following the official reporting of the 1960 decennial census, or after the first regular legislative session if the session occurs thereafter, notwithstanding the provision as to time contained in Section 3 of Article VI. All other provisions of Article VI shall apply in the first reapportionment.

@@ -1,0 +1,2 @@
+# Article III, Section 25. Department Heads
+The head of each principal department shall be a single executive unless otherwise provided by law. He shall be appointed by the governor, subject to confirmation by a majority of the members of the legislature in joint session, and shall serve at the pleasure of the governor, except as otherwise provided in this article with respect to the secretary of state. The heads of all principal departments shall be citizens of the United States.
