@@ -1,0 +1,2 @@
+# Article VIII, Section 9. Sales and Grants
+Subject to the provisions of this section, the legislature may provide for the sale or grant of state lands, or interests therein, and establish sales procedures. All sales or grants shall contain such reservations to the State of all resources as may be required by Congress or the State and shall provide for access to these resources. Reservation of access shall not unnecessarily impair the owners' use, prevent the control of trespass, or preclude compensation for damages.

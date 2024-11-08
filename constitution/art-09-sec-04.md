@@ -1,0 +1,2 @@
+# Article IX, Section 4. Exemptions
+The real and personal property of the State or its political subdivisions shall be exempt from taxation under conditions and exceptions which may be provided by law. All, or any portion of, property used exclusively for nonprofit religious, charitable, cemetery, or educational purposes, as defined by law, shall be exempt from taxation. Other exemptions of like or different kind may be granted by general law. All valid existing exemptions shall be retained until otherwise provided by law.

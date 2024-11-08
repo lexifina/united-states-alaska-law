@@ -1,0 +1,2 @@
+# Article III, Section 19. Military Authority
+The governor is commander-in-chief of the armed forces of the State. He may call out these forces to execute the laws, suppress or prevent insurrection or lawless violence, or repel invasion. The governor, as provided by law, shall appoint all general and flag officers of the armed forces of the State, subject to confirmation by a majority of the members of the legislature in joint session. He shall appoint and commission all other officers.

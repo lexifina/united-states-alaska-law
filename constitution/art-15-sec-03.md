@@ -1,0 +1,2 @@
+# Article XV, Section 3. Local Government
+Cities, school districts, health districts, public utility districts, and other local subdivisions of government existing on the effective date of this constitution shall continue to exercise their powers and functions under existing law, pending enactment of legislation to carry out the provisions of this constitution. New local subdivisions of government shall be created only in accordance with this constitution.

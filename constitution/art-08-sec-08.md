@@ -1,0 +1,2 @@
+# Article VIII, Section 8. Leases
+The legislature may provide for the leasing of, and the issuance of permits for exploration of, any part of the public domain or interest therein, subject to reasonable concurrent uses. Leases and permits shall provide, among other conditions, for payment by the party at fault for damage or injury arising from noncompliance with terms governing concurrent use, and for forfeiture in the event of breach of conditions.

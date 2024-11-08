@@ -1,0 +1,2 @@
+# Article XV, Section 6. Governor to Proclaim Election
+When the people of the Territory ratify this constitution and it is approved by the duly constituted authority of the United States, the governor of the Territory shall, within thirty days after receipt of the official notification of such approval, issue a proclamation and take necessary measures to hold primary and general elections for all state elective offices provided for by this constitution.

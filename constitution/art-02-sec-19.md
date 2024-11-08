@@ -1,0 +1,2 @@
+# Article II, Section 19. Local or Special Acts
+The legislature shall pass no local or special act if a general act can be made applicable. Whether a general act can be made applicable shall be subject to judicial determination. Local acts necessitating appropriations by a political subdivision may not become effective unless approved by a majority of the qualified voters voting thereon in the subdivision affected.

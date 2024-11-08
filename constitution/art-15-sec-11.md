@@ -1,0 +1,2 @@
+# Article XV, Section 11. Terms of First State Legislators
+The first state legislators shall hold office for a term beginning with the day on which they assume office and ending at noon on the fourth Monday in January after the next general election, except that senators elected for four-year terms shall serve an additional two years thereafter. If the first general election is held in an even-numbered year, it shall be deemed to be the general election for that year.
