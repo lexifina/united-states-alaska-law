@@ -1,0 +1,2 @@
+# Article I, Section 16. Civil Suits; Trial by Jury
+In civil cases where the amount in controversy exceeds two hundred fifty dollars, the right of trial by a jury of twelve is preserved to the same extent as it existed at common law. The legislature may make provision for a verdict by not less than three-fourths of the jury and, in courts not of record, may provide for a jury of not less than six or more than twelve.

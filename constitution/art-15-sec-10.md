@@ -1,0 +1,2 @@
+# Article XV, Section 10. Election of First Senators
+At the first state general election, one senator shall be chosen for a two-year term from each of the following senate districts, described in Section 2 of Article XIV: A, B, D, E, G, I, J, L, N, and O. At the same election, one senator shall be chosen for a four-year term from each of the following senate districts described in Section 2 of Article XIV: A, C, E, F, H, J, K, M, N, and P.

@@ -1,0 +1,2 @@
+# Article II, Section 14. Passage of Bills
+The legislature shall establish the procedure for enactment of bills into law. No bill may become law unless it has passed three readings in each house on three separate days, except that any bill may be advanced from second to third reading on the same day by concurrence of three-fourths of the house considering it. No bill may become law without an affirmative vote of a majority of the membership of each house. The yeas and nays on final passage shall be entered in the journal.

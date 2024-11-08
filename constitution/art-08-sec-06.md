@@ -1,0 +1,2 @@
+# Article VIII, Section 6. State Public Domain
+Lands and interests therein, including submerged and tidal lands, possessed or acquired by the State, and not used or intended exclusively for governmental purposes, constitute the state public domain. The legislature shall provide for the selection of lands granted to the State by the United States, and for the administration of the state public domain.
