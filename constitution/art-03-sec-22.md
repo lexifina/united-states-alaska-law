@@ -1,0 +1,2 @@
+# Article III, Section 22. Executive Branch
+All executive and administrative offices, departments, and agencies of the state government and their respective functions, powers, and duties shall be allocated by law among and within not more than twenty principal departments, so as to group them as far as practicable according to major purposes. Regulatory, quasi-judicial, and temporary agencies may be established by law and need not be allocated within a principal department.

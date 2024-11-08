@@ -1,0 +1,2 @@
+# Article XI, Section 7. Restrictions
+The initiative shall not be used to dedicate revenues, make or repeal appropriations, create courts, define the jurisdiction of courts or prescribe their rules, or enact local or special legislation. The referendum shall not be applied to dedications of revenue, to appropriations, to local or special legislation, or to laws necessary for the immediate preservation of the public peace, health, or safety.

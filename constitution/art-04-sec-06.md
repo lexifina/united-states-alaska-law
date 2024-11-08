@@ -1,0 +1,2 @@
+# Article IV, Section 6. Approval or Rejection
+Each supreme court justice and superior court judge shall, in the manner provided by law, be subject to approval or rejection on a nonpartisan ballot at the first general election held more than three years after his appointment. Thereafter, each supreme court justice shall be subject to approval or rejection in a like manner every tenth year, and each superior court judge, every sixth year.
