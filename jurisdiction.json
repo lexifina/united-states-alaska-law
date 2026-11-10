@@ -1,0 +1,9 @@
+{
+  "path": "us-ak",
+  "code": "AK",
+  "name": "Alaska",
+  "level": "state",
+  "repo": "https://github.com/lexifina/united-states-alaska-law",
+  "build": "built: Constitution of the State of Alaska (2024 printing); Alaska Statutes 2025, every title the Legislature prints (46 titles, 20,829 sections), one version each",
+  "register_date": "2026-11-10"
+}
