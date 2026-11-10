@@ -1,0 +1,663 @@
+{
+ "country": "US-AK",
+ "acts": [
+  {
+   "slug": "constitution",
+   "short": "Alaska Const.",
+   "title": "Constitution of the State of Alaska",
+   "url": "https://akleg.gov/docs/pdf/Alaska_Constitution.pdf",
+   "versions": [
+    {
+     "from": "2024-11-08",
+     "units": 218,
+     "source_url": "https://akleg.gov/docs/pdf/Alaska_Constitution.pdf",
+     "sha256": "5854f712a8e45f89a81f91c16d90c1746fddf786bf312cc2ebfb99afab35b438"
+    }
+   ]
+  },
+  {
+   "slug": "title-01-general-provisions",
+   "short": "AS tit. 1",
+   "title": "Alaska Statutes Title 1: General Provisions",
+   "url": "https://www.akleg.gov/basis/statutes.asp#01",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 24,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=1&secEnd=1",
+     "sha256": "424c3cb9a29e4c2d60659b8509c756927f449e51335c92f2348c321557571e8b"
+    }
+   ]
+  },
+  {
+   "slug": "title-02-aeronautics",
+   "short": "AS tit. 2",
+   "title": "Alaska Statutes Title 2: Aeronautics",
+   "url": "https://www.akleg.gov/basis/statutes.asp#02",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 79,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=2&secEnd=2",
+     "sha256": "3786ab7e5dcc23d16def1842830186fa3a363786fd89d231d472a5d40832f334"
+    }
+   ]
+  },
+  {
+   "slug": "title-03-agriculture-animals-and-food",
+   "short": "AS tit. 3",
+   "title": "Alaska Statutes Title 3: Agriculture, Animals, and Food",
+   "url": "https://www.akleg.gov/basis/statutes.asp#03",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 151,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=3&secEnd=3",
+     "sha256": "e95d10c0dc42a6ec7b4ecb7bc8cc865a3e546145f20ceda4b904b88a192c6cd9"
+    }
+   ]
+  },
+  {
+   "slug": "title-04-alcoholic-beverages",
+   "short": "AS tit. 4",
+   "title": "Alaska Statutes Title 4: Alcoholic Beverages",
+   "url": "https://www.akleg.gov/basis/statutes.asp#04",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 214,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=4&secEnd=4",
+     "sha256": "f2bfd6a97431c40452a037a392d186821bbf4e72c1ed28ee409b4a501b8dcdd4"
+    }
+   ]
+  },
+  {
+   "slug": "title-05-amusements-and-sports",
+   "short": "AS tit. 5",
+   "title": "Alaska Statutes Title 5: Amusements and Sports",
+   "url": "https://www.akleg.gov/basis/statutes.asp#05",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 129,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=5&secEnd=5",
+     "sha256": "015e5c022ada3a098756c616237d425d05d9e88d7849e208c3c7e553f5cb1c30"
+    }
+   ]
+  },
+  {
+   "slug": "title-06-banks-and-financial-institutions",
+   "short": "AS tit. 6",
+   "title": "Alaska Statutes Title 6: Banks and Financial Institutions",
+   "url": "https://www.akleg.gov/basis/statutes.asp#06",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 582,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=6&secEnd=6",
+     "sha256": "3d78db6357e4e953a10ecd5acd47751dc8a9041f53c6c4e9b5206241e3339ae1"
+    }
+   ]
+  },
+  {
+   "slug": "title-08-business-and-professions",
+   "short": "AS tit. 8",
+   "title": "Alaska Statutes Title 8: Business and Professions",
+   "url": "https://www.akleg.gov/basis/statutes.asp#08",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 1420,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=8&secEnd=8",
+     "sha256": "a16bd31d03e5d2793f3b58981f32826046ecd055aec1ec39a82e3afae7e713aa"
+    }
+   ]
+  },
+  {
+   "slug": "title-09-code-of-civil-procedure",
+   "short": "AS tit. 9",
+   "title": "Alaska Statutes Title 9: Code of Civil Procedure",
+   "url": "https://www.akleg.gov/basis/statutes.asp#09",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 648,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=9&secEnd=9",
+     "sha256": "37bb8ee454b44e5483ce5ebb12389decf4fd5d571f93723f7207fec27f1a25ab"
+    }
+   ]
+  },
+  {
+   "slug": "title-10-corporations-and-associations",
+   "short": "AS tit. 10",
+   "title": "Alaska Statutes Title 10: Corporations and Associations",
+   "url": "https://www.akleg.gov/basis/statutes.asp#10",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 987,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=10&secEnd=10",
+     "sha256": "34b88d1dd793f6172a288421b1190efac2eba2a047ee5a4a091b499eb3eaf955"
+    }
+   ]
+  },
+  {
+   "slug": "title-11-criminal-law",
+   "short": "AS tit. 11",
+   "title": "Alaska Statutes Title 11: Criminal Law",
+   "url": "https://www.akleg.gov/basis/statutes.asp#11",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 371,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=11&secEnd=11",
+     "sha256": "5ffddc60b1e93d0c8798289d96be11716d92ceda264ecdba26cde757dbde2bbb"
+    }
+   ]
+  },
+  {
+   "slug": "title-12-code-of-criminal-procedure",
+   "short": "AS tit. 12",
+   "title": "Alaska Statutes Title 12: Code of Criminal Procedure",
+   "url": "https://www.akleg.gov/basis/statutes.asp#12",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 358,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=12&secEnd=12",
+     "sha256": "77ab9b7afd183a587f83be5a0c93f9d89805cb8bfad8d2cb56dada8b6960f502"
+    }
+   ]
+  },
+  {
+   "slug": "title-13-decedents-estates-guardianships-transfers-trusts-and-health-care-decisions",
+   "short": "AS tit. 13",
+   "title": "Alaska Statutes Title 13: Decedents' Estates, Guardianships, Transfers, Trusts, and Health Care Decisions",
+   "url": "https://www.akleg.gov/basis/statutes.asp#13",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 879,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=13&secEnd=13",
+     "sha256": "cd3a16ab01b0ecc26f805d8562ba76a72af33413627d3c407fedd20b131340dd"
+    }
+   ]
+  },
+  {
+   "slug": "title-14-education-libraries-and-museums",
+   "short": "AS tit. 14",
+   "title": "Alaska Statutes Title 14: Education, Libraries, and Museums",
+   "url": "https://www.akleg.gov/basis/statutes.asp#14",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 1031,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14&secEnd=14",
+     "sha256": "d20d8264e0dd875426e26c9b68fbbcbdb4a74ee02ce19010080e883563cce1e7"
+    }
+   ]
+  },
+  {
+   "slug": "title-15-elections",
+   "short": "AS tit. 15",
+   "title": "Alaska Statutes Title 15: Elections",
+   "url": "https://www.akleg.gov/basis/statutes.asp#15",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 456,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=15&secEnd=15",
+     "sha256": "2cb1b91ede0660b36e28dfc30e33aa69eb1dbece73a356c69a2222ae59f09d84"
+    }
+   ]
+  },
+  {
+   "slug": "title-16-fish-and-game",
+   "short": "AS tit. 16",
+   "title": "Alaska Statutes Title 16: Fish and Game",
+   "url": "https://www.akleg.gov/basis/statutes.asp#16",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 524,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=16&secEnd=16",
+     "sha256": "576ed01db91007c87d075ab5411ad67062f29fe3ab1d1ddf94380af84cc0f5bc"
+    }
+   ]
+  },
+  {
+   "slug": "title-17-food-and-drugs",
+   "short": "AS tit. 17",
+   "title": "Alaska Statutes Title 17: Food and Drugs",
+   "url": "https://www.akleg.gov/basis/statutes.asp#17",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 153,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=17&secEnd=17",
+     "sha256": "26b026f7c9f33390239a2a06c374ea0f5591a5791a17900e023e18b71be5c302"
+    }
+   ]
+  },
+  {
+   "slug": "title-18-health-safety-housing-human-rights-and-public-defender",
+   "short": "AS tit. 18",
+   "title": "Alaska Statutes Title 18: Health, Safety, Housing, Human Rights, and Public Defender",
+   "url": "https://www.akleg.gov/basis/statutes.asp#18",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 1024,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=18&secEnd=18",
+     "sha256": "f4a8fc8fbc46707ce016317d3690327f42b3f95cf85a567631011f69264b1228"
+    }
+   ]
+  },
+  {
+   "slug": "title-19-highways-and-ferries",
+   "short": "AS tit. 19",
+   "title": "Alaska Statutes Title 19: Highways and Ferries",
+   "url": "https://www.akleg.gov/basis/statutes.asp#19",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 241,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=19&secEnd=19",
+     "sha256": "329ea744865a6b3fbbf8f80c115c2d3a3a5781800f7f741171d7fada361f2f02"
+    }
+   ]
+  },
+  {
+   "slug": "title-20-infants-and-incompetents",
+   "short": "AS tit. 20",
+   "title": "Alaska Statutes Title 20: Infants and Incompetents",
+   "url": "https://www.akleg.gov/basis/statutes.asp#20",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 1,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=20&secEnd=20",
+     "sha256": "70a8858a631e03e9d901763465da6b38fb5dbf4a3ab53df17740453a63d6479b"
+    }
+   ]
+  },
+  {
+   "slug": "title-21-insurance",
+   "short": "AS tit. 21",
+   "title": "Alaska Statutes Title 21: Insurance",
+   "url": "https://www.akleg.gov/basis/statutes.asp#21",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 1255,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=21&secEnd=21",
+     "sha256": "0fe0d6f0aab4c278b77b8bb507d2446d3db8f77c81b769bcb819e5084319d75f"
+    }
+   ]
+  },
+  {
+   "slug": "title-22-judiciary",
+   "short": "AS tit. 22",
+   "title": "Alaska Statutes Title 22: Judiciary",
+   "url": "https://www.akleg.gov/basis/statutes.asp#22",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 152,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=22&secEnd=22",
+     "sha256": "c5cf8da77cdc59c78a860e97dfe9fc59d78049c4b09ea706057e070a5ac4bf6d"
+    }
+   ]
+  },
+  {
+   "slug": "title-23-labor-and-workers-compensation",
+   "short": "AS tit. 23",
+   "title": "Alaska Statutes Title 23: Labor and Workers' Compensation",
+   "url": "https://www.akleg.gov/basis/statutes.asp#23",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 505,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=23&secEnd=23",
+     "sha256": "b7eb2ff7aac3299bd9ee181a6fdecedb65bbaa56cdef498b23dc5d104c784767"
+    }
+   ]
+  },
+  {
+   "slug": "title-24-legislature-and-lobbying",
+   "short": "AS tit. 24",
+   "title": "Alaska Statutes Title 24: Legislature and Lobbying",
+   "url": "https://www.akleg.gov/basis/statutes.asp#24",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 304,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=24&secEnd=24",
+     "sha256": "9cfba6a999870350a4f1b72f29acb608ef8cf2f09166183b48d43b77c8bb80fe"
+    }
+   ]
+  },
+  {
+   "slug": "title-25-marital-and-domestic-relations",
+   "short": "AS tit. 25",
+   "title": "Alaska Statutes Title 25: Marital and Domestic Relations",
+   "url": "https://www.akleg.gov/basis/statutes.asp#25",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 362,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=25&secEnd=25",
+     "sha256": "abe9c297c229bd6987a176b05b341b4fdf6ecaf27fe643d62c016a2cae7b283f"
+    }
+   ]
+  },
+  {
+   "slug": "title-26-military-affairs-veterans-disasters-and-aerospace",
+   "short": "AS tit. 26",
+   "title": "Alaska Statutes Title 26: Military Affairs, Veterans, Disasters, and Aerospace",
+   "url": "https://www.akleg.gov/basis/statutes.asp#26",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 320,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=26&secEnd=26",
+     "sha256": "d43a2b75e73b0cff02a25a08d91b01ffc586cabd47690975848c14d365705a66"
+    }
+   ]
+  },
+  {
+   "slug": "title-27-mining",
+   "short": "AS tit. 27",
+   "title": "Alaska Statutes Title 27: Mining",
+   "url": "https://www.akleg.gov/basis/statutes.asp#27",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 142,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=27&secEnd=27",
+     "sha256": "d0982a84c97d17dd23239bc9508b555c5f5c66fa0830439d0af8f8880736fc7d"
+    }
+   ]
+  },
+  {
+   "slug": "title-28-motor-vehicles",
+   "short": "AS tit. 28",
+   "title": "Alaska Statutes Title 28: Motor Vehicles",
+   "url": "https://www.akleg.gov/basis/statutes.asp#28",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 505,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=28&secEnd=28",
+     "sha256": "9f7b2c78ad4f945a845d0ea895743317198ff65a348ec209cb0200c155e7adf9"
+    }
+   ]
+  },
+  {
+   "slug": "title-29-municipal-government",
+   "short": "AS tit. 29",
+   "title": "Alaska Statutes Title 29: Municipal Government",
+   "url": "https://www.akleg.gov/basis/statutes.asp#29",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 530,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=29&secEnd=29",
+     "sha256": "4521dd5d18e4db503dd40b7c40032e7ac8d03005988b77e5fe5f6b647cf4d05f"
+    }
+   ]
+  },
+  {
+   "slug": "title-30-navigation-harbors-shipping-and-transportation-facilities",
+   "short": "AS tit. 30",
+   "title": "Alaska Statutes Title 30: Navigation, Harbors, Shipping, and Transportation Facilities",
+   "url": "https://www.akleg.gov/basis/statutes.asp#30",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 89,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=30&secEnd=30",
+     "sha256": "c5d0204587fde9fc05ec59faec886826bd7d114dd2111b4134965cef615779ab"
+    }
+   ]
+  },
+  {
+   "slug": "title-31-oil-and-gas",
+   "short": "AS tit. 31",
+   "title": "Alaska Statutes Title 31: Oil and Gas",
+   "url": "https://www.akleg.gov/basis/statutes.asp#31",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 72,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=31&secEnd=31",
+     "sha256": "899a6f8ff0ad423e4b5739e82b92b4b4e0f593f04e4fcb45e562ecbcadc661e1"
+    }
+   ]
+  },
+  {
+   "slug": "title-32-partnership",
+   "short": "AS tit. 32",
+   "title": "Alaska Statutes Title 32: Partnership",
+   "url": "https://www.akleg.gov/basis/statutes.asp#32",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 129,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=32&secEnd=32",
+     "sha256": "38fa0db286799745cacd61707fceaabfbaaa8ad0c226cc15523a2ba12cb85e47"
+    }
+   ]
+  },
+  {
+   "slug": "title-33-probation-prisons-pardons-and-prisoners",
+   "short": "AS tit. 33",
+   "title": "Alaska Statutes Title 33: Probation, Prisons, Pardons, and Prisoners",
+   "url": "https://www.akleg.gov/basis/statutes.asp#33",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 150,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=33&secEnd=33",
+     "sha256": "37dd588eb7425d801e65ffef5db306317c1a29fecda838762d7440c20e8c5b80"
+    }
+   ]
+  },
+  {
+   "slug": "title-34-property",
+   "short": "AS tit. 34",
+   "title": "Alaska Statutes Title 34: Property",
+   "url": "https://www.akleg.gov/basis/statutes.asp#34",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 563,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=34&secEnd=34",
+     "sha256": "e1eeb1024117e288fef615da563aba8e40b8e137b2cc68b1786ba5f7b14259b1"
+    }
+   ]
+  },
+  {
+   "slug": "title-35-public-buildings-works-and-improvements",
+   "short": "AS tit. 35",
+   "title": "Alaska Statutes Title 35: Public Buildings, Works, and Improvements",
+   "url": "https://www.akleg.gov/basis/statutes.asp#35",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 156,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=35&secEnd=35",
+     "sha256": "e2c78887cc00d0ae5e81b5f52cf93caf3506f0b18a79ccb7d87424edfdae6ef6"
+    }
+   ]
+  },
+  {
+   "slug": "title-36-public-contracts",
+   "short": "AS tit. 36",
+   "title": "Alaska Statutes Title 36: Public Contracts",
+   "url": "https://www.akleg.gov/basis/statutes.asp#36",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 212,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=36&secEnd=36",
+     "sha256": "e9b073e0a4c2cecb013bc43eb2b84d6c7a3e490f428a097028883d52352da75f"
+    }
+   ]
+  },
+  {
+   "slug": "title-37-public-finance",
+   "short": "AS tit. 37",
+   "title": "Alaska Statutes Title 37: Public Finance",
+   "url": "https://www.akleg.gov/basis/statutes.asp#37",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 396,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=37&secEnd=37",
+     "sha256": "4a04dc8d2663dc3e2db69f24b0919ad99d8fb196e2f25dab6b2701c56fe4e63c"
+    }
+   ]
+  },
+  {
+   "slug": "title-38-public-land",
+   "short": "AS tit. 38",
+   "title": "Alaska Statutes Title 38: Public Land",
+   "url": "https://www.akleg.gov/basis/statutes.asp#38",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 345,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=38&secEnd=38",
+     "sha256": "0238005dd9f6b3b71160e54e1610a321d86596cd611a5789fd016536e0c5da38"
+    }
+   ]
+  },
+  {
+   "slug": "title-39-public-officers-and-employees",
+   "short": "AS tit. 39",
+   "title": "Alaska Statutes Title 39: Public Officers and Employees",
+   "url": "https://www.akleg.gov/basis/statutes.asp#39",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 459,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=39&secEnd=39",
+     "sha256": "fe8b66535f6bef008308457bfa18fe2a8dbc539945674b075b2bfd762ebf1424"
+    }
+   ]
+  },
+  {
+   "slug": "title-40-public-records-and-recorders",
+   "short": "AS tit. 40",
+   "title": "Alaska Statutes Title 40: Public Records and Recorders",
+   "url": "https://www.akleg.gov/basis/statutes.asp#40",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 85,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=40&secEnd=40",
+     "sha256": "b0f821ed63b9c3220144aca272785435ab72b31cf802275566ebe036263f1e33"
+    }
+   ]
+  },
+  {
+   "slug": "title-41-public-resources",
+   "short": "AS tit. 41",
+   "title": "Alaska Statutes Title 41: Public Resources",
+   "url": "https://www.akleg.gov/basis/statutes.asp#41",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 401,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=41&secEnd=41",
+     "sha256": "4b587ab8991c0af3c9806581cdf294f7adb954c7d9efbde1db632a496f50c52b"
+    }
+   ]
+  },
+  {
+   "slug": "title-42-public-utilities-and-carriers-and-energy-programs",
+   "short": "AS tit. 42",
+   "title": "Alaska Statutes Title 42: Public Utilities and Carriers and Energy Programs",
+   "url": "https://www.akleg.gov/basis/statutes.asp#42",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 439,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=42&secEnd=42",
+     "sha256": "6090c711f037572d8430d0149ca99818908c8533a850a42f5e8892da9479b128"
+    }
+   ]
+  },
+  {
+   "slug": "title-43-revenue-and-taxation",
+   "short": "AS tit. 43",
+   "title": "Alaska Statutes Title 43: Revenue and Taxation",
+   "url": "https://www.akleg.gov/basis/statutes.asp#43",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 675,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=43&secEnd=43",
+     "sha256": "309f1fd5b0392d5b3a6ab550620ee8238df36e8d376a3ca33a84fca77b83be6d"
+    }
+   ]
+  },
+  {
+   "slug": "title-44-state-government",
+   "short": "AS tit. 44",
+   "title": "Alaska Statutes Title 44: State Government",
+   "url": "https://www.akleg.gov/basis/statutes.asp#44",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 1081,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=44&secEnd=44",
+     "sha256": "2506b5ab54576c19a4c702e0c689ce71528b9c944595004f70ac49fec3b6be84"
+    }
+   ]
+  },
+  {
+   "slug": "title-45-trade-and-commerce",
+   "short": "AS tit. 45",
+   "title": "Alaska Statutes Title 45: Trade and Commerce",
+   "url": "https://www.akleg.gov/basis/statutes.asp#45",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 1301,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=45&secEnd=45",
+     "sha256": "ce8318988eba8ee3928239aa36922975b0a09eeadd5fe269f91b6a4624b15490"
+    }
+   ]
+  },
+  {
+   "slug": "title-46-water-air-energy-and-environmental-conservation",
+   "short": "AS tit. 46",
+   "title": "Alaska Statutes Title 46: Water, Air, Energy, and Environmental Conservation",
+   "url": "https://www.akleg.gov/basis/statutes.asp#46",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 381,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=46&secEnd=46",
+     "sha256": "9ad4989ea281a02fc03dc54f6dd701da0f4a45617332ec47b1bc88f24089af62"
+    }
+   ]
+  },
+  {
+   "slug": "title-47-welfare-social-services-and-institutions",
+   "short": "AS tit. 47",
+   "title": "Alaska Statutes Title 47: Welfare, Social Services, and Institutions",
+   "url": "https://www.akleg.gov/basis/statutes.asp#47",
+   "versions": [
+    {
+     "from": "2025-12-31",
+     "units": 751,
+     "source_url": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=47&secEnd=47",
+     "sha256": "750dd2f1c614ad2d11715247ea7fbb7f23e1843d56957d3a623c8b023f90437c"
+    }
+   ]
+  }
+ ]
+}
