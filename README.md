@@ -14,7 +14,7 @@ The constitution and statute law of Alaska as a git repository: one file per sec
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
 | `constitution/` | Constitution of the State of Alaska | 1 | Current text (oldest version available), 2024 printing |
-| `title-01-general-provisions/` ... `title-47-welfare-social-services-and-institutions/` | Alaska Statutes, one folder per title (46 titles) | 1 each | Current text (oldest version available), "Alaska Statutes 2025" |
+| `code/title-01-general-provisions/` ... `code/title-47-welfare-social-services-and-institutions/` | Alaska Statutes, one folder per title (46 titles) | 1 each | Current text (oldest version available), "Alaska Statutes 2025" |
 
 Every section the Legislature publishes online is included (20,829 section files), repealed and renumbered sections as it prints them (heading and note). A note the Legislature prints under a chapter or title heading (a whole chapter repealed or renumbered, or a reference table) is kept in a file of its own, `<title>-<chapter>-000.md` (203 files). Title 7 (Boroughs) prints nothing but its heading and has no folder; Title 20 (Infants and Incompetents) holds only its 1982 table of transferred sections.
 
